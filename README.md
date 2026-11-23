@@ -36,22 +36,22 @@ Test the speed, offline reliability, and real-time multi-device sync of **CellFl
 
 Running a modern mobile retail and repair business requires precision across **unique IMEI-tracked handsets**, hundreds of accessories, **customer credit ledgers (Khata / Udhaar)**, **installment financing (EMI)**, **repair service jobs**, and **used-device identity verification**.
 
-**CellFlow** replaces paper registers, fragmented spreadsheets, and legacy desktop software with a sleek, mobile-first, **offline-capable POS operating system** featuring real-time synchronization between **Owner (Admin)** and **Staff (Salesman)** phones.
+**CellFlow** replaces paper registers, fragmented spreadsheets, and legacy desktop software with a sleek, mobile-first, **offline-capable POS operating system** featuring real-time synchronization between **Owner (Admin)** and **Staff** phones.
 
 ---
 
-## 🔥 Flagship Feature: Enterprise Salesman Mode & Zero-Trust Counter Control
+## 🔥 Flagship Feature: Enterprise Staff Access & Zero-Trust Counter Control
 
-One of CellFlow's standout breakthroughs is **Salesman Mode** — purpose-built for shop owners who want staff managing counter sales on a second device **without ever exposing wholesale profits, business secrets, or risking data manipulation**.
+One of CellFlow's standout breakthroughs is **Staff Access** — purpose-built for shop owners who want counter staff (salesmen, cashiers, or repair technicians) running operations on a second device **without ever exposing wholesale profits, business secrets, or risking data manipulation**.
 
-* **📷 1-Scan Passwordless QR Pairing:** Connect a salesman's phone in seconds by scanning a **10-minute expiring encrypted QR code** generated on the Admin phone. Staff access the counter immediately without ever knowing the owner's email, password, or OTP — and without forced pin/biometric lockouts upon pairing.
+* **📷 1-Scan Passwordless QR Pairing:** Connect a staff phone in seconds by scanning a **10-minute expiring encrypted QR code** generated on the Admin phone. Staff access the counter immediately without ever knowing the owner's email, password, or OTP — and without forced pin/biometric lockouts upon pairing.
 * **🙈 Wholesale Cost & Profit Privacy:** Automatically conceals purchase/cost prices, net profit margins, supplier totals, shop expenses, and 12-month financial analytics from staff devices.
 * **🛡️ 13 Granular Micro-Action Guards & 9 Module Controls:**
   * **Loss-Sale Prevention:** Blocks staff from billing products below wholesale cost.
   * **Anti-Tampering Controls:** Restricts invoice deletions, EMI payment reversals, EMI plan edits, Khata record deletions, unauthorized stock edits, and bulk database exports.
   * **Per-Device Screen Access:** Toggle individual tabs (*Dashboard, New Sale, Products, Repairs, History, Khata, Payments, EMI, Inventory*) dynamically per device.
-* **📡 Real-Time Staff Activity Audit Trail:** Automatically captures every counter sale, Khata collection, EMI reversal, and repair action tagged with **Salesman Name, Device Model, Severity, and Timestamp** — including offline queuing so no event is ever missed.
-* **⚡ Live Permission Updates & 1-Tap Kill Switch:** Adjust staff permissions live over WebSockets, stamp the active salesman's identity onto receipts, or **instantly revoke & remotely wipe** any paired device if an employee leaves or a phone is lost.
+* **📡 Real-Time Staff Activity Audit Trail:** Automatically captures every counter sale, Khata collection, EMI reversal, and repair action tagged with **Staff Name, Device Model, Severity, and Timestamp** — including offline queuing so no event is ever missed.
+* **⚡ Live Permission Updates & 1-Tap Kill Switch:** Adjust staff permissions live over WebSockets, stamp the active staff member's identity onto receipts, or **instantly revoke & remotely wipe** any paired device if an employee leaves or a phone is lost.
 
 | Counter Security Layer | Protection Provided to the Business Owner |
 |---|---|
@@ -77,7 +77,7 @@ One of CellFlow's standout breakthroughs is **Salesman Mode** — purpose-built 
 - **Supplier Purchases & Excel Export:** Track inward stock batches, vendor balances, and export stock sheets to `.xlsx`.
 
 ### 3. 📒 Digital Khata (Customer Udhaar & Ledger)
-- **Zero-Duplicate Multi-Device Settlement:** Atomic **"Mark as Paid"** linking ensures Admin and Salesman devices display identical "Paid" badges and net balances in real time without ghost entries.
+- **Zero-Duplicate Multi-Device Settlement:** Atomic **"Mark as Paid"** linking ensures Admin and Staff devices display identical "Paid" badges and net balances in real time without ghost entries.
 - **Payment Reminders & PDF Statements:** Schedule due reminders and send branded ledger statements over WhatsApp.
 
 ### 4. 📅 Deterministic Installment (EMI) Management
@@ -116,7 +116,7 @@ CellFlow uses a **Local-First, Cloud-Authoritative Delta** architecture engineer
 ### Key Architectural & Security Guarantees:
 - **Zero-Echo Realtime Delta Engine:** Synchronizes single-row database changes instantaneously across connected devices while suppressing local write echoes to eliminate sync loops and unnecessary database egress.
 - **Brute-Force PIN Protection & PBKDF2 Crypto:** Enforces progressive temporary lockouts on failed PIN attempts alongside `120,000`-iteration salted `PBKDF2` hashing and Android auto-backup extraction protection (`allowBackup="false"`).
-- **Scoped Salesman Authentication & Zero-Leak RLS:** Salesman devices authenticate with isolated scoped credentials, Admin devices block accidental self-pairing into Salesman Mode, and PostgreSQL Row-Level Security isolates every shop's data.
+- **Scoped Staff Access Authentication & Zero-Leak RLS:** Staff devices authenticate with isolated scoped credentials, Admin devices block accidental self-pairing into Staff Access, and PostgreSQL Row-Level Security isolates every shop's data.
 - **Automatic Edge Server Time-Drift Correction:** Measures clock skew against authoritative server time via zero-cost HTTP headers, ensuring chronological accuracy and clean conflict resolution even if a device clock is misconfigured.
 - **ACID-Compliant Database Procedures & SHA-256 OTA:** Multi-step sales, reversals, Khata settlements, and repair deliveries execute atomically inside PostgreSQL transactions, while live OTA updates verify `SHA-256` checksums before activation.
 - **Encrypted Backups:** Scheduled daily `.shopbak` local archives and encrypted cloud restoration flows.

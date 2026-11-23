@@ -10,7 +10,7 @@
 
 ## 🌟 Executive Summary
 
-**CellFlow v3.5.1** delivers a major **UI & usability overhaul**, **press-and-hold bilingual metric guides** in pure English and Urdu, **automated mobile layout overflow fixes**, and comprehensive **security hardening** — including **brute-force PIN rate limiting with salted PBKDF2 cryptography**, **zero-leak scoped salesman authentication**, **Android OS backup extraction blocking**, and **`SHA-256` verified live OTA update support**.
+**CellFlow v3.5.1** delivers a major **UI & usability overhaul**, **press-and-hold bilingual metric guides** in pure English and Urdu, **automated mobile layout overflow fixes**, and comprehensive **security hardening** — including **brute-force PIN rate limiting with salted PBKDF2 cryptography**, **zero-leak scoped Staff Access authentication**, **Android OS backup extraction blocking**, and **`SHA-256` verified live OTA update support**.
 
 ---
 
@@ -24,8 +24,8 @@
   * Upgraded Settings Drawer layout, refreshed Inventory Analytics and Khata Ledger screens, enhanced the interactive login mascot, and expanded Urdu translations across the app.
 * **📱 Responsive Mobile Screen Fit & Overflow Guards:**
   * Fixed horizontal overflow on narrow mobile screens (such as New Sale Quick Pick cards), reinforced CSS grid shrink boundaries, and added automated layout overflow verification checks.
-* **🔍 Enhanced Salesman Audit & Repair Tracking:**
-  * Salesman product edit audit logs now show structured old-vs-new diffs (stock & pricing changes), paired with clean `TKxxxxxx` repair ticket tracking at `track.cellflow.shop`.
+* **🔍 Enhanced Staff Activity Audit & Repair Tracking:**
+  * Staff product edit audit logs now show structured old-vs-new diffs (stock & pricing changes), paired with clean `TKxxxxxx` repair ticket tracking at `track.cellflow.shop`.
 * **⚡ Live OTA Update Readiness:**
   * Integrated seamless in-app OTA bundle architecture with offline caching so future minor updates can deploy cleanly without reinstalling APKs.
 
@@ -35,8 +35,8 @@
 
 * **🔐 Brute-Force PIN Lockout & PBKDF2 Cryptography:**
   * Added progressive rate limiting (`5s` up to `5 min` lockout) on failed `LockedScreen` PIN attempts, backed by `120,000`-iteration salted **PBKDF2** hashing and timing-safe verification.
-* **🛡️ Scoped Salesman Pairing & Admin Lock Guard:**
-  * Paired salesman devices authenticate with isolated scoped credentials instead of sharing Admin JWT session tokens, include guardrails preventing an Admin phone from switching itself into Salesman Mode, and perform automatic rollback on pairing errors.
+* **🛡️ Scoped Staff Access Pairing & Admin Lock Guard:**
+  * Paired staff devices authenticate with isolated scoped credentials instead of sharing Admin JWT session tokens, include guardrails preventing an Admin phone from switching itself into Staff Access, and perform automatic rollback on pairing errors.
 * **🧱 Strict Multi-Tenant Row-Level Security (`RLS`):**
   * Enforced PostgreSQL RLS isolation policies across tenant tables so every shop's invoices, inventory, Khata ledgers, and customer accounts remain strictly isolated.
 * **📦 Android Data Backup Extraction Disabled:**
