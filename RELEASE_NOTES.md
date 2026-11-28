@@ -15,7 +15,7 @@
 
 ### ✨ Key Upgrades in v3.5.3
 * **📊 12-Sheet OpenXML Styled Excel Export Studio:**
-  * Replaced basic spreadsheets with a rich 12-sheet styled `.xlsx` workbook covering 12-month sales, net profit ledger, Dual IMEI handset stock, accessories inventory, Digital Khata, Qist EMI schedules, Repair Lab history, and shop expenses.
+  * Replaced basic spreadsheets with a rich 12-sheet styled `.xlsx` workbook covering 12-month sales, net profit ledger, unified Phone Register handset stock, accessories inventory, Digital Khata, Qist EMI schedules, Repair Lab history, and shop expenses.
 * **💵 Expected Cash in Drawer (Galla) & Forensic Staff Audit:**
   * Added an **Expected Cash in Drawer (Galla)** reconciliation strip directly inside Staff Activity Logs.
   * Redesigned audit entries into scannable Fintech ledger rows with old-vs-new forensic diffs, financial scorecard, red-flag anomaly filter, 30-day automatic retention, and **1-tap A4 PDF audit report export**.
@@ -32,7 +32,7 @@
 1. Download the official APK directly from `cellflow.shop`:  
    👉 **[Download CellFlow-v3.5.3.apk](https://cellflow.shop/CellFlow-v3.5.3.apk)**
 2. Open the downloaded file on your Android phone and select **Update / Install**.
-3. All existing shop inventory, Dual IMEI records, Digital Khata ledgers, Qist schedules, and repair tickets remain **100% intact and automatically preserved**.
+3. All existing shop inventory, Phone Register (IMEI/barcode) records, Digital Khata ledgers, Qist schedules, and repair tickets remain **100% intact and automatically preserved**.
 
 ---
 
