@@ -1,57 +1,57 @@
-# 🚀 CellFlow Android Release Notes — Version 3.5.1
+# 🚀 CellFlow Android Release Notes — Version 3.5.3
+
+**Release Tag:** `v3.5.3-production` (`versionCode 30503`)  
+**Target Platform:** Android (Smartphones & Tablets)  
+**APK Build:** `CellFlow-v3.5.3.apk`  
+**Direct Official Download:** [Download CellFlow v3.5.3 APK (cellflow.shop)](https://cellflow.shop/CellFlow-v3.5.3.apk)  
+**Official Portal:** [https://cellflow.shop](https://cellflow.shop)  
+**WhatsApp Support:** [+92 331 7581533](https://wa.me/923317581533)
+
+---
+
+## 🌟 What's New in v3.5.3
+
+**CellFlow v3.5.3** is a major enterprise upgrade covering **12-Sheet Styled Excel Business Intelligence Exports**, **Forensic Staff Activity Auditing with Expected Cash in Drawer (Galla) Reconciliation**, a **redesigned 1-Tap Mobile Repair Lab Pipeline**, **75% smaller initial startup bundle**, and **0ms offline cold-start hydration**.
+
+### ✨ Key Upgrades in v3.5.3
+* **📊 12-Sheet OpenXML Styled Excel Export Studio:**
+  * Replaced basic spreadsheets with a rich 12-sheet styled `.xlsx` workbook covering 12-month sales, net profit ledger, Dual IMEI handset stock, accessories inventory, Digital Khata, Qist EMI schedules, Repair Lab history, and shop expenses.
+* **💵 Expected Cash in Drawer (Galla) & Forensic Staff Audit:**
+  * Added an **Expected Cash in Drawer (Galla)** reconciliation strip directly inside Staff Activity Logs.
+  * Redesigned audit entries into scannable Fintech ledger rows with old-vs-new forensic diffs, financial scorecard, red-flag anomaly filter, 30-day automatic retention, and **1-tap A4 PDF audit report export**.
+* **🔧 Redesigned Mobile Repair Lab:**
+  * Upgraded the Repair tab with an Executive Command Banner, **1-tap pipeline stage stepper**, universal search, and status-driven cards linked directly to customer live tracking (`track.cellflow.shop`).
+* **📒 Khata UX & A4 PDF Statements:**
+  * Upgraded Digital Khata with clean A4 PDF account statements and smooth toggleable multi-select quick-note chips.
+* **⚡ 75% Smaller Bundle & 0ms Offline Cold-Start:**
+  * Eliminated re-render storms and heavy GPU shader overhead, cut initial JS bundle size by ~75%, and guaranteed instant 0ms offline local hydration when opening the app in basement mobile plazas without internet.
+* **🛡️ Progressive Login Rate Limiting & Official Staff Access Branding:**
+  * Added progressive brute-force login rate limiting alongside clean **Staff Access** terminology across all English and Urdu screens.
+
+### 📲 How to Update to v3.5.3
+1. Download the official APK directly from `cellflow.shop`:  
+   👉 **[Download CellFlow-v3.5.3.apk](https://cellflow.shop/CellFlow-v3.5.3.apk)**
+2. Open the downloaded file on your Android phone and select **Update / Install**.
+3. All existing shop inventory, Dual IMEI records, Digital Khata ledgers, Qist schedules, and repair tickets remain **100% intact and automatically preserved**.
+
+---
+
+## 📜 Previous Release Archive — Version 3.5.1
 
 **Release Tag:** `v3.5.1-production`  
-**Target Platform:** Android (Smartphones & Tablets)  
-**APK Build:** `cellflow v3.5.1.apk`  
-**Direct Download:** [Download CellFlow v3.5.1 APK](https://txhcdtownkvydrdxlmjd.supabase.co/storage/v1/object/public/App_release/cellflow%20v3.5.1.apk)  
-**Official Portal:** [cellflow.shop](https://cellflow.shop)  
+
+### ✨ 1. Features & UI Improvements (v3.5.1)
+* **💡 Press & Hold Metric Guides (English & Urdu):** Long-press summary cards across Dashboard, Inventory, Khata Book, Products, Payments, and Sales History to view plain-language explanations in pure English or Urdu.
+* **📊 Smart Month-over-Month Dashboard Insights:** Added Dashboard comparison pill alongside True Net Profit and Revenue.
+* **🎨 Redesigned System Settings, Inventory & Khata UI:** Upgraded Settings Drawer, Inventory Analytics, Khata Ledger, and expanded Urdu translations.
+* **📱 Responsive Mobile Screen Fit & Overflow Guards:** Fixed horizontal overflow on narrow mobile viewports with automated overflow checks.
+* **⚡ Live OTA Update Readiness:** Integrated `SHA-256` verified in-app OTA bundle architecture with offline caching.
+
+### 🔒 2. Security & Privacy Hardening (v3.5.1)
+* **🔐 Brute-Force PIN Lockout & PBKDF2 Cryptography:** Progressive rate limiting (`5s` up to `5 min`) backed by `120,000`-iteration salted PBKDF2 hashing.
+* **🛡️ Scoped Staff Access Pairing & Admin Lock Guard:** Isolated scoped staff authentication with automatic rollback on pairing errors.
+* **🧱 Strict Multi-Tenant Row-Level Security (`RLS`):** PostgreSQL tenant isolation across shop invoices, stock, Khata, and repairs.
+* **📦 Android Data Backup Extraction Disabled:** `android:allowBackup="false"` configured to prevent unauthorized ADB/cloud data extraction.
 
 ---
-
-## 🌟 Executive Summary
-
-**CellFlow v3.5.1** delivers a major **UI & usability overhaul**, **press-and-hold bilingual metric guides** in pure English and Urdu, **automated mobile layout overflow fixes**, and comprehensive **security hardening** — including **brute-force PIN rate limiting with salted PBKDF2 cryptography**, **zero-leak scoped Staff Access authentication**, **Android OS backup extraction blocking**, and **`SHA-256` verified live OTA update support**.
-
----
-
-## ✨ 1. New Features & UI Improvements
-
-* **💡 Press & Hold Metric Guides (English & Urdu):**
-  * Long-press any summary card across **Dashboard, Inventory, Khata Book, Products, Payments, and Sales History** to inspect exact metric meanings and calculation logic in your active app language (pure English or Urdu script).
-* **📊 Smart Month-over-Month Dashboard Insights:**
-  * Restored the Dashboard comparison pill alongside True Net Profit and Revenue, showing all positive growth and mild dips down to `-10%` while hiding steep mid-month fluctuations.
-* **🎨 Redesigned System Settings, Inventory & Khata UI:**
-  * Upgraded Settings Drawer layout, refreshed Inventory Analytics and Khata Ledger screens, enhanced the interactive login mascot, and expanded Urdu translations across the app.
-* **📱 Responsive Mobile Screen Fit & Overflow Guards:**
-  * Fixed horizontal overflow on narrow mobile screens (such as New Sale Quick Pick cards), reinforced CSS grid shrink boundaries, and added automated layout overflow verification checks.
-* **🔍 Enhanced Staff Activity Audit & Repair Tracking:**
-  * Staff product edit audit logs now show structured old-vs-new diffs (stock & pricing changes), paired with clean `TKxxxxxx` repair ticket tracking at `track.cellflow.shop`.
-* **⚡ Live OTA Update Readiness:**
-  * Integrated seamless in-app OTA bundle architecture with offline caching so future minor updates can deploy cleanly without reinstalling APKs.
-
----
-
-## 🔒 2. Security & Privacy Enhancements
-
-* **🔐 Brute-Force PIN Lockout & PBKDF2 Cryptography:**
-  * Added progressive rate limiting (`5s` up to `5 min` lockout) on failed `LockedScreen` PIN attempts, backed by `120,000`-iteration salted **PBKDF2** hashing and timing-safe verification.
-* **🛡️ Scoped Staff Access Pairing & Admin Lock Guard:**
-  * Paired staff devices authenticate with isolated scoped credentials instead of sharing Admin JWT session tokens, include guardrails preventing an Admin phone from switching itself into Staff Access, and perform automatic rollback on pairing errors.
-* **🧱 Strict Multi-Tenant Row-Level Security (`RLS`):**
-  * Enforced PostgreSQL RLS isolation policies across tenant tables so every shop's invoices, inventory, Khata ledgers, and customer accounts remain strictly isolated.
-* **📦 Android Data Backup Extraction Disabled:**
-  * Configured `android:allowBackup="false"` and `android:fullBackupContent="false"` in `AndroidManifest.xml` to block unauthorized ADB/cloud backup extraction of local shop data.
-* **🔑 `SHA-256` Update Verification & Hardened Repair Tracking:**
-  * Live OTA bundles validate against `SHA-256` checksums before activation, Bluetooth printer discovery filters non-printer devices, and public repair lookup routes enforce tightened security policies.
-
----
-
-## 📲 How to Update
-
-1. Download the latest APK:  
-   👉 [cellflow v3.5.1.apk (Direct Download)](https://txhcdtownkvydrdxlmjd.supabase.co/storage/v1/object/public/App_release/cellflow%20v3.5.1.apk)
-2. Open the downloaded file on your Android phone and select **Update / Install**.
-3. All existing shop stock, Khata ledgers, and repair tickets remain **100% intact and automatically preserved**.
-
----
-*Developed by Awais Khan (AK Softech) · [support@cellflow.shop](mailto:support@cellflow.shop) · [cellflow.shop](https://cellflow.shop)*
+*Developed by Awais Khan (AK Softech) · WhatsApp [+92 331 7581533](https://wa.me/923317581533) · [support@cellflow.shop](mailto:support@cellflow.shop) · [https://cellflow.shop](https://cellflow.shop)*
