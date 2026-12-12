@@ -1,8 +1,8 @@
 # 📱 CellFlow — Mobile Shop Software Pakistan (Multi-Device POS, QR Staff Login, Smart Inventory, Dukaan Khata & Live Repair Lab)
 
 [![Website](https://img.shields.io/badge/Website-cellflow.shop-0ea5e9.svg)](https://cellflow.shop)
-[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows%20Soon-10b981.svg)](https://cellflow.shop/free-mobile-shop-software)
-[![Version](https://img.shields.io/badge/Version-v3.5.3-2563eb.svg)](https://cellflow.shop/CellFlow-v3.5.3.apk)
+[![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows%2010%2F11-10b981.svg)](https://cellflow.shop/#desktop-edition)
+[![Version](https://img.shields.io/badge/Version-v3.8-2563eb.svg)](https://cellflow.shop/CellFlow-v3.8.apk)
 [![React](https://img.shields.io/badge/React-19.x-38bdf8.svg?logo=react)](https://react.dev/)
 [![Capacitor](https://img.shields.io/badge/Capacitor-7.x-119EFF.svg?logo=capacitor)](https://capacitorjs.com/)
 [![Backend](https://img.shields.io/badge/Backend-Supabase%20PostgreSQL%20%26%20Realtime-3ECF8E.svg?logo=supabase)](https://supabase.com/)
@@ -13,18 +13,18 @@
 
 ---
 
-## 📲 Download CellFlow v3.5.3 Android APK (Free Trial Included)
+## 📲 Download CellFlow v3.8 (Android APK & Windows 10/11 Desktop — Free Trial Included)
 
-No bulky computer, no server setup, no complicated training — install on Android and run your whole shop in minutes:
+No complicated training — install on Android, Windows 10/11 PC, or both with live 2-way cloud sync:
 
-📥 **[Download Official CellFlow v3.5.3 Android APK](https://cellflow.shop/CellFlow-v3.5.3.apk)** | **[Official Website (cellflow.shop)](https://cellflow.shop)**  
-📄 **[Read v3.5.3 Release Notes & Changelog](RELEASE_NOTES.md)**  
+📥 **[Download Official CellFlow v3.8 Android APK](https://cellflow.shop/CellFlow-v3.8.apk)** | 🖥️ **[Download Windows 10/11 Setup (.exe)](https://dl.cellflow.shop/win/CellFlow-Setup-3.8.0.exe)**  
+📄 **[Read Release Notes & Changelog](RELEASE_NOTES.md)**  
 💬 **WhatsApp Support & Shop Licensing:** [+92 331 7581533](https://wa.me/923317581533)  
 🌐 **Official Website:** [https://cellflow.shop](https://cellflow.shop)
 
 ### 🔗 Official CellFlow Guides & Module Pages (`cellflow.shop`)
 - [Mobile Shop Software Pakistan (Multi-Sync POS, Staff Access & Khata)](https://cellflow.shop/mobile-shop-software-pakistan)
-- [Free Mobile Shop Software & Android v3.5.3 Free Trial APK](https://cellflow.shop/free-mobile-shop-software)
+- [Free Mobile Shop Software & Android v3.8 Free Trial APK](https://cellflow.shop/free-mobile-shop-software)
 - [Mobile Shop Management, QR Staff Login & Galla Audit App](https://cellflow.shop/mobile-shop-management-app)
 - [Mobile Repair Shop Software & Live Customer Countdown Tracker](https://cellflow.shop/mobile-repair-shop-software)
 - [Smart Inventory, Digital Phone Register (IMEI), Dukaan Khata & Qist App](https://cellflow.shop/imei-inventory-khata-qist-app)
@@ -110,7 +110,8 @@ Built for owners who want counter staff (cashiers, technicians, sales staff) ope
 Developed by **Awais Khan (AK Softech)**
 
 - 🌐 **Official Website:** [https://cellflow.shop](https://cellflow.shop)
-- 📥 **Direct Android APK (v3.5.3):** [https://cellflow.shop/CellFlow-v3.5.3.apk](https://cellflow.shop/CellFlow-v3.5.3.apk)
+- 📥 **Direct Android APK (v3.8):** [https://cellflow.shop/CellFlow-v3.8.apk](https://cellflow.shop/CellFlow-v3.8.apk)
+- 🖥️ **Direct Windows 10/11 Setup (v3.8):** [https://dl.cellflow.shop/win/CellFlow-Setup-3.8.0.exe](https://dl.cellflow.shop/win/CellFlow-Setup-3.8.0.exe)
 - 🚀 **Product Hunt:** [CellFlow Mobile Shop POS & ERP](https://www.producthunt.com/products/cellflow-mobile-shop-pos-erp)
 - 💬 **WhatsApp Support & Shop Licensing:** [+92 331 7581533](https://wa.me/923317581533)
 - ✉️ **Business & Support Email:** [support@cellflow.shop](mailto:support@cellflow.shop)
